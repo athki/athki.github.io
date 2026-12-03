@@ -33,7 +33,7 @@ hero:
     That is the emerging bottleneck. I'm interested in building tools and infrastructure that alleviate this bottleneck.
 
     Code verification and cryptography are the building blocks that can make the agentic economy trustworthy. I run the [Lean in Munich meetup](https://luma.com/user/usr-mYj1Mw12kCdvDSb),
-    and was a guest lecturer in cryptography at Technical University of Munich.
+    and I teach a [seminar](http://lu.ma/cryptography-agentic-commerce) on Cryptography for Agentic Commerce at Technical University of Munich.
 
     I've built an MCP server that generates compliant invoices via chat, an AI tool that calculates beneficial ownership
     from private documents in minutes and a simple DNS-based merchant verification framework for
