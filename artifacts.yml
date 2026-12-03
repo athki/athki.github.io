@@ -13,6 +13,22 @@
 #    link: https://...   (or files/name.pdf for a PDF in files/)
 # ============================================================
 
+- header: Cryptography for Agentic Commerce, Session 2
+  subheader: Lecture slides · TUM School of CIT Garching · December 2026
+  text: >-
+    Slides from the second session of the reading group, on delegation and
+    attenuation: how an agent passes on a narrower slice of its authority,
+    and how a service checks it. The session walks through macaroons step
+    by step, with first-party and third-party caveats, and compares them
+    with OAuth tokens and with public-key successors such as Biscuit. It
+    then restricts the signing key itself rather than a token: with
+    policy-based signatures, an agent proves an order is within a spending
+    limit it never reveals, and with Chaum and Pedersen's wallet with an
+    observer, a chip keeps the running total. It ends with attacks that a
+    validly signed mandate does not stop, such as indirect prompt injection
+    through a supplier's catalogue.
+  link: files/cryptography_agcomm_session2.pdf
+
 - header: AI is solving problems mathematicians have worked on for decades. What now?
   subheader: Interview · 1E9 Magazin · November 2026
   text: >-
@@ -97,3 +113,22 @@
     network effects, accumulated context and process knowledge rather than
     from competing on price.
   link: https://humanandtheloop.substack.com/p/how-to-sell-to-an-ai-without-losing
+
+- header: "open.bydata: How Bavaria scales a digital public infrastructure"
+  subheader: GovTech Case Study · GovTech Deutschland · November 2025
+  text: >-
+    A case study in German that I wrote about Bavaria's open data portal
+    and the team behind it. As Director General of the technology strategy
+    division at the Bavarian Ministry of Digital Affairs, I led the
+    strategy and built and guided the team. I insisted on running it the
+    way digital products are run, which is unusual in government. It worked
+    because the Bavarian digital agency byte executed it well. The team was
+    judged on outside results, and Bavaria reached the top of the Open
+    Knowledge Foundation's open data ranking two years running. The team
+    was interdisciplinary, with UX, data science, cloud and community
+    management. Instead of publishing data itself, it built infrastructure
+    for others to publish on: open-source code, starter packs and
+    documented APIs, while each authority keeps ownership of its own data.
+    Brandenburg reused the code for its DatenAdler portal and won second
+    place in the Ko-Pionier-Preis 2025 for it.
+  link: files/govtech-case-study-open-bydata.pdf
