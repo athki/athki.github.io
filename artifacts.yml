@@ -13,6 +13,22 @@
 #    link: https://...   (or files/name.pdf for a PDF in files/)
 # ============================================================
 
+- header: A Grand Transatlantic Bargain
+  subheader: Thesis paper · Markets, Policy and Technology · December 2026
+  text: >-
+    A thesis paper arguing that the United States and Europe need a grand
+    bargain on capital, technology, industry and security, struck above all
+    with Germany and its neighbours around the Baltic Sea. Europe makes
+    investment returns at home globally attractive and keeps its access to
+    American cloud and AI; the precision manufacturing of southern Germany
+    becomes part of American rearmament and reindustrialisation; in return,
+    Europeans harden their defences against China and carry the continent's
+    defence against Russia. The paper argues that transatlantic founders and
+    investors are the constituency best placed to make the case. Read the
+    [two-page summary](files/grand-bargain-onepager.pdf) or the
+    [full report](files/grand-bargain-report.pdf).
+  link: files/grand-bargain-report.pdf
+
 - header: Cryptography for Agentic Commerce, Session 2
   subheader: Lecture slides · TUM School of CIT Garching · December 2026
   text: >-
