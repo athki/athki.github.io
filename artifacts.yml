@@ -13,6 +13,36 @@
 #    link: https://...   (or files/name.pdf for a PDF in files/)
 # ============================================================
 
+- header: Cryptography for Agentic Commerce, Session 3
+  subheader: Lecture slides · TUM School of CIT Garching · December 2026
+  text: >-
+    Slides from the third session of the reading group, on identity,
+    discovery and reputation: how a business decides whether to deal with an
+    agent it has never met. Dr Carsten Stöcker of Spherity opened with a
+    lightning talk on trust as a production factor: European business wallets
+    that derive a company's identity from the business register, mandates and
+    passports for the agents it sends out, and post-quantum corridors between
+    companies. Irfan Khan and Raj Patil of Hypermine asked why platforms that
+    have fought bots for years should now welcome agents, using live ticketing
+    as the example, and sketched how agents could be found across frameworks
+    through shared ontologies
+    ([their slides](files/cryptography_agcomm_session3_hypermine.pdf)).
+    The session slides cover the Sybil attack: Douceur's result that without an
+    authority one entity can pose as many, and how Bitcoin sidesteps it by
+    counting work instead of identities. Data from Xiong et al. show what
+    happens when nothing stands behind a review: on Base, nine in ten
+    reviewers in the ERC-8004 reputation registry are flagged as Sybils. For
+    know-your-agent, Hu and Rong's six trust models (brief, claim, proof,
+    stake, reputation and constraint) are set against the ways an LLM agent
+    fails, with trust tiers that demand more evidence as more is at stake,
+    and x401, a draft that makes a route answer 401 until the agent shows a
+    credential. Sagnik Saha presented EigenTrust, a reputation algorithm for
+    peer-to-peer networks. Resnick and Zeckhauser's study of eBay in 1999
+    closes the slides: a crude score was enough for strangers to trade,
+    partly because people held back out of courtesy and fear. Agents will
+    not, so gaming has to be made unprofitable.
+  link: files/cryptography_agcomm_session3.pdf
+
 - header: A Grand Transatlantic Bargain
   subheader: Thesis paper · Markets, Policy and Technology · December 2026
   text: >-
