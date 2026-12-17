@@ -105,10 +105,14 @@ where:
   # Keep this list short and current. Delete entries once the date has passed.
   # link is optional: the event's web page. Leave it "" and the text shows without a link.
   entries:
-    - date: "23 Nov 2026"                  # TODO
-      text: Lean in Munich meetup with Kevin Buzzard about the future of mathematics
-      place: Munich
-      link: "https://luma.com/10gfh4l4"
+    - date: "17–20 Jan 2027"
+      text: Cambridge Meets MCML, a four-day AI build sprint
+      place: Cambridge
+      link: ""
+    - date: "8–10 Mar 2027"
+      text: FMxAI 2027, Formal Methods × Artificial Intelligence
+      place: London
+      link: "https://fmxai.org"
   hook: If you're there, email me and we'll find twenty minutes.
 
 contact:
