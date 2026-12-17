@@ -13,6 +13,21 @@
 #    link: https://...   (or files/name.pdf for a PDF in files/)
 # ============================================================
 
+- header: Letting agents act on your behalf
+  subheader: Slides for executives · TUM reading group Cryptography for Agentic Commerce · December 2026
+  text: >-
+    A short deck for leaders, drawn from the reading group: five challenges
+    companies face when agents act for them, and three counterintuitive
+    findings. Permissions were built for people, and only bounds enforced
+    with cryptography, not guardrails, make some failures impossible.
+    Websites built to keep bots out must now let in customers' agents.
+    Companies will have to prove that an agent followed their rules. Payment
+    providers face a buyer who is an agent. And cryptography must be easy to
+    swap as AI and quantum computing advance. The findings: prompt injection
+    can be bounded but never closed, reputation needs a cost behind it, and
+    liability attaches where an informal prompt becomes a formal order.
+  link: files/letting-agents-act-on-your-behalf.pdf
+
 - header: Cryptography for Agentic Commerce, Session 3
   subheader: Lecture slides · TUM School of CIT Garching · December 2026
   text: >-
